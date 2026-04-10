@@ -27,4 +27,8 @@ public class Rectangle  implements Shape{
     public double getWidth() {
         return width;
     }
+
+    public boolean isSquare() {
+        return width == height;
+    }
 }
