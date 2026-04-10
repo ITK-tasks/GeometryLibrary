@@ -6,12 +6,21 @@
 
     <groupId>com.geometry</groupId>
     <artifactId>GeometryLibrary</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.1.0</version>
+    <packaging>pom</packaging>
+
+    <name>Geometry Library Parent</name>
+    <description>Библиотека для работы с геометрическими фигурами</description>
 
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
+    <modules>
+        <module>geometry-2d</module>
+        <module>GeometryUtils</module>
+        <module>ThreeDimensionalShapes</module>
+    </modules>
 
 </project>
