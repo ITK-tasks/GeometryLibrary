@@ -20,6 +20,7 @@
     <modules>
         <module>geometry-2d</module>
         <module>GeometryUtils</module>
+        <module>ThreeDimensionalShapes</module>
     </modules>
 
 </project>
