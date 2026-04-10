@@ -19,6 +19,7 @@
     </properties>
     <modules>
         <module>geometry-2d</module>
+        <module>GeometryUtils</module>
     </modules>
 
 </project>
